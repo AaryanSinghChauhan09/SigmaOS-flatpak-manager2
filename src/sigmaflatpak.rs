@@ -1,6 +1,6 @@
 //! SigmaFlatpak - Flatpak Package Management
 //!
-//! Inspired by Flatpak, this module provides Flatpak package management including
+//! SigmaOS-native component
 //! sandboxed applications, runtime management, and Flatpak repository support.
 
 
