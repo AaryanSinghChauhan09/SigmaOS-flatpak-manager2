@@ -3,7 +3,6 @@
 //! SigmaOS-native component
 //! sandboxed applications, runtime management, and Flatpak repository support.
 
-
 extern crate alloc;
 use alloc::collections::BTreeMap;
 use alloc::string::String;
