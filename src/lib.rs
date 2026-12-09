@@ -1,5 +1,7 @@
 //! flatpak-manager2 — backend-dispatch library.
 #![forbid(unsafe_code)]
+pub mod sigmaflatpak;
+
 use std::ffi::OsString;
 use std::path::PathBuf;
 use std::process::{Command, ExitStatus};
