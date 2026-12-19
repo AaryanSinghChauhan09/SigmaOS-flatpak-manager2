@@ -1,6 +1,6 @@
 ---
 name: sigmaos-flatpak-manager2-maintenance
-description: Maintain SigmaOS-flatpak-manager2 (system): Flatpak Manager flatpak manager compatibility layer for SigmaOS
+description: "Maintain SigmaOS-flatpak-manager2 (system): Flatpak Manager flatpak manager compatibility layer for SigmaOS"
 ---
 
 # SigmaOS-flatpak-manager2 Maintenance & Parity Skill
