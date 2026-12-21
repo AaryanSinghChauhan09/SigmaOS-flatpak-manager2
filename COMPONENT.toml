@@ -7,7 +7,7 @@ description = "Flatpak Manager flatpak manager compatibility layer for SigmaOS"
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["sigmaos-flatpak-manager2"]
 depends_on = []
 
 [maturity]
