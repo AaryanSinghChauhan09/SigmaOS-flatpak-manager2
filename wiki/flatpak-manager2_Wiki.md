@@ -4,7 +4,7 @@ Flatpak Manager flatpak manager compatibility layer for SigmaOS
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-flatpak-manager2`
 - **Maturity:** Implemented
 - **Language:** rust
 
