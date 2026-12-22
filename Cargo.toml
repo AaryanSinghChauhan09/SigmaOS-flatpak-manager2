@@ -3,7 +3,7 @@ name = "SigmaOS-flatpak-manager2"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
-description = "SigmaOS flatpak-manager2 component - backend dispatch"
+description = "Flatpak Manager flatpak manager compatibility layer for SigmaOS"
 
 [lib]
 name = "flatpak_manager2"
