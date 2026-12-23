@@ -20,7 +20,7 @@ Use this skill whenever modifying `SigmaOS-flatpak-manager2` code, tests, manife
 | **Language** | rust |
 | **License** | GPL-3.0-or-later |
 | **Tier** | Tier 2 |
-| **Provides** | "sigmaflatpak" |
+| **Provides** | "sigmaos-flatpak-manager2" |
 | **Depends on** | None declared |
 
 ## 2. Current Status
