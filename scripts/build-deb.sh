@@ -61,7 +61,7 @@ trap 'rm -rf "$STAGE"' EXIT
 mkdir -p "${STAGE}/DEBIAN" \
          "${STAGE}/usr/bin" \
          "${STAGE}/usr/share/doc/sigmaos-flatpak-manager2"
-install -m 755 "target/${TARGET_SUBDIR}${PROFILE}/SigmaOS-flatpak-manager2" \
+install -m 755 "target/${TARGET_SUBDIR}${PROFILE}/SigmaOS_flatpak_manager2" \
         "${STAGE}/usr/bin/sigmaos-flatpak-manager2"
 install -m 644 debian/copyright \
         "${STAGE}/usr/share/doc/sigmaos-flatpak-manager2/copyright"
