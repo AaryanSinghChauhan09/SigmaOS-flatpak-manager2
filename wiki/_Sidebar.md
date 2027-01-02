@@ -1,6 +1,7 @@
 ## SigmaOS-flatpak-manager2
 
 - [Home](Home.md)
+- [Development-Plan](Development-Plan.md) — SigmaOS-flatpak-manager2 — Development Plan
 - [flatpak-manager2_Wiki](flatpak-manager2_Wiki.md) — SigmaOS-flatpak-manager2 Component Wiki
 - [Regression-matrix](Regression-matrix.md) — SigmaOS-SigmaOS-flatpak-manager2 — Regression Matrix
 - [SIGMAOS-FLATPAK-MANAGER2_Wiki](SIGMAOS-FLATPAK-MANAGER2_Wiki.md) — SigmaOS-SigmaOS-flatpak-manager2 Component Wiki
